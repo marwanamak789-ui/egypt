@@ -1,0 +1,232 @@
+html {
+    background: url(background.webp) no-repeat center/cover;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: rgba(255,255,255,0.92);
+    width: 92%;
+    max-width: 860px;
+    margin: 60px auto;
+    padding: 40px;
+    border-radius: 22px;
+    box-shadow: 0 25px 70px rgba(0,0,0,0.25);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #111;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.main-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 55px;
+    background: #111;
+    color: white;
+    border-radius: 40px;
+    text-decoration: none;
+}
+
+.main-btn:hover {
+    background: #000;
+}
+
+form div div {
+    background: #fff;
+    padding: 18px;
+    border-radius: 14px;
+    margin-bottom: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background: #f4f4f4;
+}
+
+button {
+    display: block;
+    margin: 35px auto;
+    padding: 14px 60px;
+    border: none;
+    border-radius: 40px;
+    background: #111;
+    color: white;
+    font-weight: 600;
+}
+
+
+.hero.egypt {
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.25),
+            rgba(0,0,0,0.25)
+        ),
+        url(egypt.jpg) no-repeat center/cover;
+
+    color: rgb(126, 112, 52);
+    border-radius: 20px;
+    padding: 90px 30px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.hero.egypt h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.hero.egypt p {
+    max-width: 650px;
+    margin: auto;
+    font-size: 17px;
+}
+
+.about,
+.facts,
+.cta {
+    margin-top: 50px;
+}
+
+.about h3,
+.facts h3,
+.cta h3 {
+    color: #8b5e00;
+    margin-bottom: 10px;
+}
+
+.facts ul {
+    list-style: none;
+    padding: 0;
+}
+
+.facts li {
+    background: #f7f2e8;
+    padding: 12px;
+    border-radius: 12px;
+    margin: 10px 0;
+}
+
+.cta {
+    background: #111;
+    color: white;
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+
+:root {
+    --gold: #c9a44d;
+    --sand: #f5efe6;
+    --nile: #0a4f70;
+    --dark: #111;
+}
+
+
+header h1 {
+    color: var(--gold);
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: var(--dark);
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+
+
+form div div {
+    background: var(--sand);
+    border-left: 5px solid var(--gold);
+}
+
+
+
+input {
+    background: #ffffff;
+}
+
+input:focus {
+    box-shadow: 0 0 0 2px rgba(201,164,77,0.4);
+}
+
+
+
+button {
+    background: linear-gradient(135deg, #c9a44d, #f1d27a);
+    color: #000;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #b8943f, #e6c468);
+}
+
+
+body.payment {
+    border-top: 8px solid var(--gold);
+}
+
+
+
+body.booking {
+    border-top: 8px solid var(--nile);
+}
+
+
+body.home {
+    border-top: 8px solid #8b5e00;
+}
+
+.hotel-list {
+    margin-top: 40px;
+}
+
+.hotel-card {
+    background: #d1b47a;
+    padding: 22px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    border-left: 6px solid #b99d65;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.hotel-card h3 {
+    margin-bottom: 8px;
+    color: #000000;
+}
+
+.hotel-card p {
+    color: #000000;
+}
